@@ -163,7 +163,7 @@ void GraphInfoDialog::setInfoTexts()
                                              "<li>a node with depth 29.3x probably represents a sequence which "
                                              "occurs twice</li>"
                                              "<li>a node with depth 43.4x probably represents a sequence which "
-                                             "occurs twice</li>"
+                                             "occurs thrice</li>"
                                              "<li>etc.</li></ul>");
     ui->estimatedSequenceLengthInfoText->setInfoText("An estimate of the underlying sequence length, accounting for "
                                                      "repeated sequences.<br><br>"
